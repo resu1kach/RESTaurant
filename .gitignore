@@ -1,0 +1,6 @@
+# Ignore ALL node_modules folders recursively
+**/node_modules/
+
+# Ignore package.json and package-lock.json in ALL subfolders
+**/package.json
+**/package-lock.json
