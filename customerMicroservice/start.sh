@@ -20,7 +20,7 @@ npm -v # Should print "11.3.0".
 cd "$(dirname "$0")"
 
 echo "[+] Installing dependencies..."
-npm install dotenv express jsonwebtoken mongoose
+npm install dotenv express jsonwebtoken mongoose bcrypt
 
 if [ $? -ne 0 ]; then
   echo "[-] npm install failed. Exiting."
