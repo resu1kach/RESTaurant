@@ -38,7 +38,7 @@ router.get('/menu', verifyJWT, isRestaurant, async (req, res) => {
   res.json(items);
 });
 
-// update menu item price
+// update menu item
 router.put('/menu/:id', verifyJWT, isRestaurant, async (req, res) => {
   const { id } = req.params;
   const { price, description, name } = req.body;
