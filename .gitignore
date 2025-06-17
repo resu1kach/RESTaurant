@@ -4,3 +4,6 @@
 # Ignore package.json and package-lock.json in ALL subfolders
 **/package.json
 **/package-lock.json
+
+**/application.py
+**/myenv/

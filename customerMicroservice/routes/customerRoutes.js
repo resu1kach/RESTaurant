@@ -21,18 +21,18 @@ const isCustomer = async (req, res, next) => {
   }
 };
 
-// GET /api/customer/restaurants
+// GET /customer/restaurants
 router.get(
   '/restaurants',
   verifyJWT, 
-  isCustomer,      // + requireRole('customer') if desired
+  isCustomer,
   async (req, res) => {
     const list = await Restaurant.find({}, 'name phone email');
     res.json(list);
   }
 );
 
-// GET /api/customer/restaurants/:restaurantId/menu
+// GET /customer/restaurants/:restaurantId/menu
 router.get(
   '/restaurants/:restaurantId/menu',
   verifyJWT,
@@ -46,7 +46,7 @@ router.get(
   }
 );
 
-// POST /api/customer/orders
+// POST /customer/orders
 router.post(
   '/orders',
   verifyJWT,
@@ -64,7 +64,7 @@ router.post(
   }
 );
 
-// GET /api/customer/orders/details/:orderId
+// GET /customer/orders/details/:orderId
 router.get(
   '/orders/details/:orderId',
   verifyJWT,
@@ -89,7 +89,7 @@ router.get(
   }
 );
 
-// DELETE /api/customer/orders/cancel/:orderId
+// DELETE /customer/orders/cancel/:orderId
 router.delete(
   '/orders/cancel/:orderId',
   verifyJWT,
