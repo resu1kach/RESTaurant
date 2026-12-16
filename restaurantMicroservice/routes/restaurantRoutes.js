@@ -1,11 +1,8 @@
 const express = require('express');
-const bcrypt = require('bcrypt');
-const jwt = require('jsonwebtoken');
 const Restaurant = require('../models/Restaurant');
 const MenuItem = require('../models/MenuItem');
 const verifyJWT = require('../middleware/verifyJWT');
 const Order = require('../models/Order');
-const customer = require('../models/Customer');
 
 const router = express.Router();
 

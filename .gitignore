@@ -1,9 +1,8 @@
-# Ignore ALL node_modules folders recursively
+# Dependencies
 **/node_modules/
 
-# Ignore package.json and package-lock.json in ALL subfolders
-**/package.json
-**/package-lock.json
+# Environment variables (copy .env.example -> .env and fill in real values)
+**/.env
 
-**/application.py
-**/myenv/
+# Logs
+**/npm-debug.log*

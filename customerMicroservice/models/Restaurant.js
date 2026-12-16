@@ -3,8 +3,9 @@ const mongoose = require('mongoose');
 const restaurantSchema = new mongoose.Schema({
   name:     String,
   phone:    String,
-  email:    String,
-  username: String   // if you ever want to show a handle
+  email:    { type: String, unique: true },
+  username: { type: String, unique: true },
+  password: String
 });
 
 // This will use the "restaurants" collection under the hood
